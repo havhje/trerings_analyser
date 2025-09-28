@@ -1,0 +1,26 @@
+[project]
+name = "tre-ringer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "altair>=5.5.0",
+    "anthropic>=0.68.1",
+    "dplpy>=0.1.5",
+    "duckdb>=1.4.0",
+    "marimo>=0.16.2",
+    "nbformat>=5.10.4",
+    "openai>=1.109.1",
+    "pandas>=2.3.2",
+    "polars[pyarrow]>=1.33.1",
+    "pyarrow>=21.0.0",
+    "pytest>=8.4.2",
+    "python-lsp-ruff>=2.2.2",
+    "python-lsp-server>=1.13.1",
+    "ruff>=0.13.2",
+    "sqlglot>=27.19.0",
+    "vegafusion>=2.0.2",
+    "vl-convert-python>=1.8.0",
+    "websockets>=15.0.1",
+]
